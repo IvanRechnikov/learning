@@ -1,0 +1,13 @@
+{
+    "name": "ivan/my-package",
+    "description": "Учебный пакет",
+    "type": "library",
+    "autoload": {
+        "psr-4": {
+            "Ivan\\MyPackage\\": "src/"
+        }
+    },
+    "require": {
+        "php": "^8.2"
+    }
+}

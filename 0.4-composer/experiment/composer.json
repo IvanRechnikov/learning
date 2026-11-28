@@ -1,0 +1,12 @@
+{
+    "name": "ivan/experiment",
+    "authors": [
+        {
+            "name": "Ivan Rechnikov",
+            "email": "rechnikov2000@mail.ru"
+        }
+    ],
+    "require": {
+        "ramsey/uuid": "^4.10"
+    }
+}
