@@ -11,7 +11,7 @@
 - [x] 0.2 ООП-архитектура (абстракция, интерфейсы, полиморфизм, SOLID)
 - [х] 0.3 Исключения
 - [x] 0.4 Composer / PSR-4 / пакеты
-- [ ] 0.5 БД глубоко (JOIN, prepared statements, транзакции)
+- [х] 0.5 БД глубоко (JOIN, prepared statements, транзакции)
 - [ ] 0.6 CLI / Linux
 - [ ] 0.7 JS для Laravel
 
