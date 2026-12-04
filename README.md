@@ -13,7 +13,7 @@
 - [x] 0.4 Composer / PSR-4 / пакеты
 - [х] 0.5 БД глубоко (JOIN, prepared statements, транзакции)
 - [x] 0.6 CLI / Linux
-- [ ] 0.7 JS для Laravel
+- [x] 0.7 JS для Laravel
 
 ### Фаза 1: Laravel Core
 - [ ] 1.1 Старт (роуты, контроллеры, Blade)
